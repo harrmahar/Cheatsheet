@@ -1,3 +1,5 @@
+python3 -c "import math,collections; d=open('/home/'+__import__('getpass').getuser()+'/Downloads/Tornado','rb').read(); print(-sum((n/len(d))*math.log2(n/len(d)) for n in collections.Counter(d).values()))"
+
 python3 -c "import math,collections; d=open('Tornado','rb').read(); print(round(-sum((n/len(d))*math.log2(n/len(d)) for n in collections.Counter(d).values()),2))"
 
 grep -E '^[^a-zA-Z0-9][a-z][A-Z][a-z][^a-zA-Z0-9][a-z]$' Passwords.txt
